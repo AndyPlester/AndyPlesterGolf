@@ -157,6 +157,7 @@ strong{color:var(--ink)}
 .hero-credit span{font-size:.82rem;line-height:1.3;color:var(--ink-soft)}
 .hero-credit b{color:var(--ink);font-size:.9rem}
 .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem}
+.in-person-cta{justify-content:center}
 .hero-modes{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.85rem}
 .hero-venue{margin:.85rem 0 0;font-size:.85rem;color:var(--ink-faint)}
 .hero-venue a{color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:2px}
