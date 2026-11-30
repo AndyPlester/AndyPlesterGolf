@@ -202,7 +202,7 @@ window.enableMetaPixel = function () {
 // A click is deliberately not labelled as a completed lead: completion happens
 // on Skillest and needs a separate Skillest-side event or confirmation page.
 (function () {
-  var links = document.querySelectorAll('a[href*="skillest.com/coach/andyplester#evaluation"]');
+  var links = document.querySelectorAll('a[href*="skillest.com/"][href$="#evaluation"]');
   if (!links.length) return;
   var page = (window.location.pathname.split("/").pop() || "home").replace(/\.html$/, "");
   links.forEach(function (link, index) {
