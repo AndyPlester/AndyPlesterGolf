@@ -648,3 +648,17 @@ html.js .reveal.in .zoom{transform:scale(1)}
 .assessment-footer{background:var(--dark);color:var(--on-dark-soft);padding:1.4rem 0;font-size:.74rem}.assessment-footer .assessment-wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between}.assessment-footer a{color:var(--on-dark-soft);text-decoration:underline}
 @media(max-width:699px){.assessment-page .section{padding:3rem 0}.assessment-page .section-head{margin-bottom:1.45rem}.assessment-steps{gap:.82rem}.assessment-steps article{padding:1.15rem}.assessment-steps article>span{margin-bottom:.7rem}.assessment-suits-grid{gap:1.65rem}.assessment-area-grid{gap:.68rem}.assessment-area-grid article{padding:.95rem 1.05rem}.assessment-proof .section-head{margin-bottom:1.5rem}.assessment-trust{margin-bottom:1.65rem}.assessment-faq .faq-list{gap:.65rem}.assessment-final{padding:3.25rem 0}}
 @media(min-width:700px){.assessment-header{padding-inline:2rem}.assessment-hero{padding:4.5rem 0}.assessment-hero-grid{grid-template-columns:1.08fr .92fr;gap:4rem}.assessment-main-cta{width:auto}.assessment-note{text-align:left}.assessment-video-placeholder{min-height:28rem}.assessment-steps{grid-template-columns:repeat(3,1fr)}.assessment-process-cta .btn{width:auto}.assessment-suits-grid{grid-template-columns:.9fr 1.1fr;gap:4rem}.assessment-review-grid{grid-template-columns:repeat(2,1fr)}.assessment-final .btn{width:auto}}
+
+/* ---------- Up & Down Game reader page ---------- */
+.club-reader-hero{min-height:calc(100vh - 5rem);display:flex;align-items:center;padding:calc(var(--header-h-compact) + 4rem) 0 5rem;background:radial-gradient(circle at 88% 16%,var(--gold-tint),transparent 30%),var(--bg);overflow:hidden}
+.club-reader-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(13rem,19rem);gap:clamp(3rem,8vw,7rem);align-items:center}
+.club-reader-copy{max-width:47rem}
+.club-reader-copy h1{font-size:clamp(2.5rem,5.5vw,4.8rem);line-height:1.02;letter-spacing:-.04em;margin-bottom:1.4rem}
+.club-reader-lead{max-width:43rem;color:var(--ink-soft);font-size:clamp(1.05rem,1.7vw,1.25rem);line-height:1.7;margin-bottom:2rem}
+.club-reader-actions{display:flex;flex-wrap:wrap;gap:.85rem;align-items:stretch}
+.club-reader-actions .btn{min-height:3.5rem}
+.club-reader-fact{margin:1.6rem 0 0;padding-top:1.15rem;border-top:1px solid var(--line);color:var(--ink-faint);font-size:.78rem;line-height:1.6}
+.club-reader-book{position:relative;transform:rotate(2deg);filter:drop-shadow(0 24px 28px rgba(14,42,27,.2))}
+.club-reader-book::before{content:"";position:absolute;inset:8% -18%;z-index:-1;border-radius:50%;background:var(--gold-tint);filter:blur(28px)}
+.club-reader-book img{width:100%;height:auto;border-radius:.2rem}
+@media(max-width:760px){.club-reader-hero{min-height:auto;padding:calc(var(--header-h-compact) + 3rem) 0 4rem}.club-reader-wrap{grid-template-columns:1fr;gap:2.8rem}.club-reader-copy{text-align:center}.club-reader-copy .eyebrow{margin-inline:auto}.club-reader-copy h1{font-size:clamp(2.25rem,11vw,3.4rem)}.club-reader-actions{flex-direction:column}.club-reader-actions .btn{width:100%;white-space:normal;line-height:1.25}.club-reader-fact{max-width:32rem;margin-inline:auto}.club-reader-book{width:min(13rem,58vw);margin-inline:auto}}
