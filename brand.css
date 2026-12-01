@@ -163,6 +163,7 @@ strong{color:var(--ink)}
 .hero-venue a{color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:560px){
   .hero-cta,.hero-modes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem}
+  .hero-cta.in-person-cta{grid-template-columns:minmax(0,1fr)}
   .hero-cta .btn,.hero-modes .btn{display:flex;align-items:center;justify-content:center;min-width:0;text-align:center;padding:.8rem .5rem;font-size:.8rem;line-height:1.25;white-space:normal;overflow-wrap:break-word}
 }
 .cards-note a{color:var(--green);font-weight:600;text-decoration:underline}
